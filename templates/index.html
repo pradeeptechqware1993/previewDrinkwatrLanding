@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section class="centerContent">
+    <div class="container">
+        <div class="wtrLogoArea">
+            <div class="watrLogo">
+                <img src="{% static 'images/drinkwatr.svg' %}" class="img-fluid" />
+            </div>
+            <div class="data">WE  HAVE RE-POSITIONED TO <span>LEAD IN FRONTIER TECHNOLOGY.</span></div>
+            <!-- <div class="data text-center mt-4 letters-spacing"><span>Flowing 2026</span></div> -->
+
+            <div class="timeManage deskTime">
+                <h4><span class="cmn days">300</span><span> DAYS</span></h4>
+                <img src="{% static 'images/big2drop.png' %}" class="img-fluid" />
+
+                <h4><span class="cmn hours">07</span><span> HRS.</span></h4>
+                <img src="{% static 'images/big2drop.png' %}" class="img-fluid" />
+
+                <h4><span class="cmn minutes">07</span><span> MIN.</span></h4>
+            </div>
+
+
+            <div class="release">OUR RELEASE OF FRONTIER INNOVATION IS <span>Coming SOON</span> </div>
+
+            <div class="timeManage mobileTime">
+                <h4><span class="cmn days">300</span><span> DAYS</span></h4>
+                <img src="{% static 'images/big2drop.png' %}" class="img-fluid" />
+
+                <h4><span class="cmn hours">07</span><span> HRS.</span></h4>
+                <img src="{% static 'images/big2drop.png' %}" class="img-fluid" />
+
+                <h4><span class="cmn minutes">07</span><span> MIN.</span></h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="vdo">
+    <video style="width: 100%; height: auto; object-fit: cover;" autoplay="" loop="" muted="" playsinline="">
+        <source src="{% static 'images/WATRWELL_INTRO.mp4' %}" type="video/mp4">
+    </video>
+</section>
+{% endblock %}
